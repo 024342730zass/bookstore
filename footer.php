@@ -1,0 +1,1 @@
+<hr><p>Minimal Bookstore</p></body></html>
